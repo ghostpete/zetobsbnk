@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>
-      Your number One institution. Derive the best service and
-      experience with us. Let us help you change your financial status.
+      Your number One institution. Derive the best service and experience with
+      us. Let us help you change your financial status.
     </title>
     <script src="https://cdn.tailwindcss.com"></script>
 
@@ -273,6 +273,10 @@
       const popupBox = document.getElementById("lockPopupBox");
       const logoutBtn = document.getElementById("logoutBtn");
       const closeBtn = document.getElementById("closePopup");
+
+      window.addEventListener("DOMContentLoaded", function () {
+        popup.classList.remove("hidden");
+      });
 
       logoutBtn.addEventListener("click", async () => {
         try {
