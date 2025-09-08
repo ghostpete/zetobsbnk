@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Your number One institution. Derive the best service and
+      experience with us. Let us help you change your financial status.
+    </title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      /* Keep it neat & not too big */
+      #google_translate_element {
+        background: white;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 6px 10px;
+        font-size: 14px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      /* Make select box readable */
+      .goog-te-combo {
+        padding: 4px 6px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+        color: #333;
+        background-color: #f9f9f9;
+      }
+
+      /* Hide ugly Google branding bar */
+      .goog-te-banner-frame.skiptranslate,
+      body > .skiptranslate {
+        display: none !important;
+      }
+      body {
+        top: 0 !important;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-100 font-arial">
+    <!-- 🌐 Google Translate -->
+    <div
+      id="google_translate_element"
+      class="fixed bottom-4 right-4 z-50"
+    ></div>
+    <!-- Header -->
+    <div class="bg-gradient-to-b from-red-600 to-red-800 text-white">
+      <!-- Top bar -->
+      <div
+        class="flex flex-col md:flex-row justify-between items-start md:items-center px-4 py-2 text-sm space-y-2 md:space-y-0"
+      >
+        <div
+          class="flex flex-col md:flex-row items-start md:items-center space-y-2 md:space-y-0 md:space-x-4 w-full md:w-auto"
+        >
+          <span>🔒 Personal Online</span>
+          <div class="bg-red-700 px-3 py-1 rounded w-full md:w-auto">
+            <span>Tomek Ebner A</span>
+            <select class="bg-transparent text-white ml-2 w-full md:w-auto">
+              <option>log in to other accounts</option>
+            </select>
+          </div>
+          <span class="text-xs"
+            >Last Login:<span id="lastLogin" class="text-xs"></span
+          ></span>
+          <!-- ✅ Logout button -->
+          <button
+            id="logoutBtn"
+            class="bg-green-600 px-4 py-1 rounded text-sm w-full md:w-auto"
+          >
+            Log Out
+          </button>
+        </div>
+      </div>
+
+      <!-- Navigation tabs -->
+      <div class="flex flex-wrap">
+        <a
+          href="#"
+          class="flex-1 text-center bg-white text-red-800 px-4 py-2 border-b-2 border-red-600 font-semibold"
+          >Account Summary</a
+        >
+        <a
+          href="#"
+          class="flex-1 text-center bg-red-700 text-white px-4 py-2 hover:bg-red-600"
+          >Account Details & History</a
+        >
+        <a
+          href="#"
+          class="flex-1 text-center bg-red-700 text-white px-4 py-2 hover:bg-red-600"
+          >Account Preferences</a
+        >
+        <a href="#" class="flex-1 text-center bg-red-600 text-white px-4 py-2"
+          >Statements</a
+        >
+        <a
+          href="#"
+          class="flex-1 text-center bg-red-700 text-white px-4 py-2 hover:bg-red-600"
+          >Messages</a
+        >
+        <a
+          href="#"
+          class="flex-1 text-center bg-red-700 text-white px-4 py-2 hover:bg-red-600"
+          >Transfer Funds</a
+        >
+      </div>
+
+      <!-- Sub-navigation -->
+      <div
+        class="bg-red-600 px-4 py-2 text-sm flex flex-wrap space-x-0 md:space-x-6 space-y-2 md:space-y-0"
+      >
+        <a href="#" class="font-semibold underline w-full md:w-auto"
+          >Accounts Summary</a
+        >
+        <a href="#" class="w-full md:w-auto">Account Details & History</a>
+        <a href="#" class="w-full md:w-auto">Edit Account Information</a>
+        <a href="#" class="w-full md:w-auto">Statements</a>
+        <a href="#" class="w-full md:w-auto">Downloads</a>
+      </div>
+
+      <!-- Promotional banner -->
+      <div class="bg-yellow-100 text-black px-4 py-2 text-sm text-center">
+        ★★★ Save great rates on Home Equity Loans
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="flex flex-col lg:flex-row bg-white">
+      <!-- Left Column -->
+      <div class="flex-1 p-6">
+        <h1 class="text-2xl font-bold text-gray-800 mb-6">Accounts Summary</h1>
+
+        <!-- Compose Message Button -->
+        <div
+          class="mb-6 flex flex-col sm:flex-row sm:items-center space-y-2 sm:space-y-0 sm:space-x-4"
+        >
+          <button class="bg-green-500 text-white px-4 py-2 rounded">
+            Compose Message
+          </button>
+          <span class="text-red-600">Contact Us | Member Summary | Help</span>
+        </div>
+
+        <!-- Balances at a Glance -->
+        <div class="mb-8">
+          <h2 class="text-lg font-semibold text-gray-700 mb-2">
+            Balances at a Glance ⓘ
+          </h2>
+          <p class="text-sm text-gray-600 mb-4">As of 27/09/2023</p>
+
+          <!-- Account Details -->
+          <div class="bg-gray-50 p-4 rounded">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+              <div>
+                <span class="font-semibold">Offshore Account</span>
+                <p class="text-sm text-gray-600">Loans</p>
+              </div>
+              <div class="text-right sm:text-right">
+                <span class="font-semibold">Balance</span>
+                <p class="text-lg">851,960.00 PLN</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+              <div>
+                <span>Account Status</span>
+              </div>
+              <div class="text-right sm:text-right">
+                <span>Active</span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+              <div>
+                <span>Transfer Status</span>
+              </div>
+              <div class="text-right sm:text-right">
+                <span class="bg-yellow-500 p-2 inline-block rounded-md"
+                  >Transfer Locked</span
+                >
+              </div>
+            </div>
+
+            <!-- Checking, Money Market and Savings Section -->
+            <div class="border-t pt-4">
+              <h3 class="font-semibold mb-4">
+                Checking, Money Market and Savings
+              </h3>
+
+              <div class="space-y-3">
+                <div class="flex flex-col sm:flex-row sm:justify-between">
+                  <span class="text-red-600">Account Name</span>
+                  <div
+                    class="flex flex-col sm:flex-row sm:space-x-8 text-sm sm:text-base"
+                  >
+                    <span>Account Number</span>
+                    <span>Current Balance</span>
+                    <span>Available Balance</span>
+                  </div>
+                </div>
+
+                <div
+                  class="flex flex-col sm:flex-row sm:justify-between items-start sm:items-center bg-white p-2 rounded"
+                >
+                  <span class="text-red-600">Checking A</span>
+                  <div
+                    class="flex flex-col sm:flex-row sm:space-x-8 text-sm sm:text-base"
+                  >
+                    <span>4900281118</span>
+                    <span>851,960.00 PLN ⚠️</span>
+                    <span>851,960.00 PLN ⚠️</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Sidebar -->
+      <div class="w-full lg:w-80 bg-gray-50 p-6">
+        <div class="mb-6">
+          <h3 class="font-semibold text-gray-700 mb-4">My Quick Links</h3>
+          <div class="space-y-2">
+            <a href="#" class="text-red-600 block">📋 View Account Details</a>
+            <a href="#" class="text-red-600 block">✏️ Edit Account Details</a>
+            <a href="#" class="text-red-600 block">💸 Transfer Funds</a>
+            <a href="#" class="text-red-600 block">✉️ Compose New Message</a>
+          </div>
+        </div>
+
+        <!-- Profile Picture -->
+        <div class="text-center mb-40">
+          <h4 class="font-semibold text-gray-700 mb-2">Profile Picture</h4>
+          <div
+            class="w-32 h-40 bg-red-900 mx-auto rounded overflow-hidden mb-2"
+          >
+            <img
+              src="images/recent_profile.jpg"
+              alt="Profile"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <p class="text-xs text-gray-600">Tomek Ebner A</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 🔔 Popup Modal -->
+    <div
+      id="lockPopup"
+      class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden"
+    >
+      <div
+        id="lockPopupBox"
+        class="bg-white p-6 rounded shadow-lg max-w-sm text-center"
+      >
+        <h2 class="text-xl font-bold text-red-600 mb-4">Account Locked</h2>
+        <p class="text-gray-700 mb-6">
+          We are sorry, but your account is locked. You need to reactivate your
+          account before proceeding.
+        </p>
+        <button id="closePopup" class="bg-red-600 text-white px-4 py-2 rounded">
+          Close
+        </button>
+      </div>
+    </div>
+
+    <!-- 🔥 JavaScript -->
+    <script>
+      const popup = document.getElementById("lockPopup");
+      const popupBox = document.getElementById("lockPopupBox");
+      const logoutBtn = document.getElementById("logoutBtn");
+      const closeBtn = document.getElementById("closePopup");
+
+      logoutBtn.addEventListener("click", async () => {
+        try {
+          const res = await fetch("/api/logout", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+          });
+
+          const data = await res.json();
+          if (data.success) {
+            window.location.href = "/login"; // redirect after logout
+          } else {
+            alert("Logout failed. Try again.");
+          }
+        } catch (err) {
+          console.error(err);
+        }
+      });
+
+      // Show popup on any clickable element except logout
+      document.addEventListener("click", function (e) {
+        const isLogout = e.target.closest("button") === logoutBtn;
+        const isCloseBtn = e.target.closest("#closePopup");
+        const isClickable =
+          e.target.closest("a") ||
+          e.target.closest("button") ||
+          e.target.closest("[role='button']");
+
+        if (isLogout || isCloseBtn) return; // don't trigger popup for logout or close
+
+        if (isClickable) {
+          e.preventDefault();
+          popup.classList.remove("hidden");
+        }
+      });
+
+      // ✅ Close popup when clicking "Close"
+      closeBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        popup.classList.add("hidden");
+      });
+
+      // ✅ Close popup when clicking outside the box
+      popup.addEventListener("click", (e) => {
+        if (!popupBox.contains(e.target)) {
+          popup.classList.add("hidden");
+        }
+      });
+
+      // ✅ Update Last Login with today's date and time
+      function updateLastLogin() {
+        const lastLoginEl = document.getElementById("lastLogin");
+        const now = new Date();
+
+        const options = { day: "numeric", month: "short" };
+        const dateStr = now.toLocaleDateString("en-US", options);
+        const timeStr = now.toLocaleTimeString([], {
+          hour: "2-digit",
+          minute: "2-digit",
+        });
+
+        lastLoginEl.innerHTML = `Last Login: ${dateStr}<br>${timeStr}`;
+      }
+
+      updateLastLogin();
+    </script>
+
+    <script type="text/javascript">
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement(
+          {
+            pageLanguage: "en",
+            layout: google.translate.TranslateElement.InlineLayout.HORIZONTAL,
+          },
+          "google_translate_element"
+        );
+      }
+    </script>
+
+    <script
+      type="text/javascript"
+      src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"
+    ></script>
+  </body>
+</html>

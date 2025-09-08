@@ -1,0 +1,25 @@
+{
+  "name": "bank_sample",
+  "version": "1.0.0",
+  "description": "This is a mini bank interface for academic purposes",
+  "license": "MIT",
+  "author": "Peter Esezobor",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=.env --watch index.js",
+    "dev": "nodemon --env-file=.env index.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "mongoose": "^8.14.3",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0"
+  }
+}
