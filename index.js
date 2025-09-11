@@ -5,7 +5,6 @@ import session from "express-session";
 import mongoose from "mongoose";
 import bcrypt from "bcrypt";
 
-import multer from "multer";
 
 import User from "./schemas/User.js";
 
@@ -23,7 +22,7 @@ const app = express();
 
 const MONGODB_URI = process.env.MONGODB_URI;
 
-const upload = multer({ dest: "upload/" });
+
 
 const connectDB = async () => {
   mongoose
@@ -80,9 +79,7 @@ app.use(
   })
 );
 
-// --- Dummy credentials ---
-const DUMMY_BANK_ID = process.env.DUMMY_BANK_ID;
-const DUMMY_PASSWORD = process.env.DUMMY_PASSWORD;
+
 
 // --- Routes ---
 app.get("/", (req, res) => {
@@ -115,10 +112,10 @@ app.post("/api/logout", (req, res) => {
   });
 });
 
-app.post("/api/auth/register", upload.single("file"), async (req, res) => {
+app.post("/api/auth/register", async (req, res) => {
   try {
-    const { bid, password, fullName } = req.body;
-    const file = req.file; // file is optional
+    const { bid, password, fullName, imageUrl } = req.body;
+    // const file = req.file; // file is optional
 
     if (!bid) return res.status(400).json({ error: "Bank ID is required" });
     if (!password)
@@ -138,9 +135,9 @@ app.post("/api/auth/register", upload.single("file"), async (req, res) => {
       password: hashedPassword,
     });
 
-    if (file) {
-      const secure_url = await uploadFileOnCloudinary(file.path);
-      newUser.imageURL = secure_url;
+    if (imageUrl) {
+    
+      newUser.imageURL = imageUrl;
       await newUser.save();
     }
 
