@@ -237,12 +237,12 @@
             class="w-32 h-40 bg-red-900 mx-auto rounded overflow-hidden mb-2"
           >
             <img
-              src="images/recent_profile.jpg"
+              id="imageURL"
               alt="Profile"
               class="w-full h-full object-cover"
             />
           </div>
-          <p class="text-xs text-gray-600">Tomek Ebner A</p>
+          <p class="text-xs text-gray-600 font-extrabold" id="customerName"></p>
         </div>
       </div>
     </div>
@@ -269,6 +269,19 @@
 
     <!-- 🔥 JavaScript -->
     <script>
+      fetch("/api/profile", { method: "GET" })
+        .then((res) => res.json())
+        .then((data) => {
+          console.log(data);
+          document.getElementById("imageURL").src = data?.user?.imageURL;
+          document.getElementById("customerName").innerHTML =
+            data?.user?.fullName;
+        })
+        .catch((err) => {
+          console.log(err);
+          window.location.href = "/login";
+        });
+
       const popup = document.getElementById("lockPopup");
       const popupBox = document.getElementById("lockPopupBox");
       const logoutBtn = document.getElementById("logoutBtn");
